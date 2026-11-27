@@ -11,6 +11,15 @@ python -m http.server 4173
 ```
 Abrir http://localhost:4173
 
+## Mostrar no celular (arquivo único)
+Mandar só o `index.html` para o celular não funciona: as fotos, o CSS e o JS ficam para trás e a página abre em branco.
+Use a versão em arquivo único, com tudo embutido:
+```
+python scripts/gerar-arquivo-unico.py
+```
+Ela é gerada em `site/dist/al-moda-feminina.html` (~3 MB). Mande esse arquivo para o celular (WhatsApp, Drive ou cabo) e abra no navegador. As fontes e o mapa precisam de internet; o resto funciona offline.
+Gere de novo sempre que mudar o site.
+
 ## Editar os dados
 `site/config.js`:
 - `whatsapp.numero`: só dígitos com 55 + DDD (ex.: `5511999998888`). **Enquanto estiver vazio, os botões e o formulário levam para o Direct do Instagram** (o formulário copia a mensagem para colar).

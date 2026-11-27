@@ -1,2 +1,5 @@
 # fotos originais baixadas do Instagram (pesadas; as otimizadas ficam em site/assets/img)
 fonte/
+
+# versão em arquivo único (gerada por scripts/gerar-arquivo-unico.py)
+site/dist/

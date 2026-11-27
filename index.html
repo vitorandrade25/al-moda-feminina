@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AL Moda Feminina · Anylory Boutique · Itupeva</title>
+  <meta name="description" content="Moda feminina com estilo e personalidade em Itupeva-SP. Jeans, vestidos, linho, laise e a coleção Secret Garden. Bag Delivery e envio para todo o Brasil.">
+  <meta name="theme-color" content="#F7F1EA">
+  <meta property="og:title" content="AL Moda Feminina · Anylory Boutique">
+  <meta property="og:description" content="Moda feminina com estilo e personalidade. Bag Delivery, envio para todo o Brasil e loja física em Itupeva.">
+  <meta property="og:image" content="assets/img/look-amarelo.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23F7F1EA'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23A8705E'%3EAL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/look-amarelo.webp">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="config.js"></script>
+</head>
+<body>
+
+  <!-- Abertura: monograma se desenhando -->
+  <div class="intro" aria-hidden="true">
+    <svg class="intro__mono" viewBox="0 0 220 140">
+      <defs>
+        <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#C38F7B"/><stop offset=".45" stop-color="#EBC9B6"/><stop offset="1" stop-color="#9E6553"/>
+        </linearGradient>
+      </defs>
+      <text x="110" y="108" text-anchor="middle">AL</text>
+    </svg>
+    <p class="intro__nome">Moda Feminina</p>
+  </div>
+
+  <div class="progresso" aria-hidden="true"><span></span></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="topo">
+    <a class="marca" href="#inicio" aria-label="AL Moda Feminina, início">
+      <span class="marca__al">AL</span>
+      <span class="marca__nome">Moda Feminina</span>
+    </a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#colecao">Secret Garden</a>
+      <a href="#jeans">Jeans</a>
+      <a href="#tons">Tons</a>
+      <a href="#bag">Bag Delivery</a>
+      <a href="#loja">Loja</a>
+    </nav>
+    <a class="botao botao--mini js-contato" href="#contato">Fale com a gente</a>
+  </header>
+
+  <main id="inicio">
+
+    <!-- 1 · Abertura cinematográfica: a rolagem conduz o editorial -->
+    <section class="cine" aria-label="Abertura">
+      <div class="cine__palco">
+        <div class="cine__eco" aria-hidden="true">AL</div>
+
+        <div class="cine__fotos" aria-hidden="true">
+          <figure class="carta carta--esq"><img src="assets/img/look-rosa.webp" alt=""></figure>
+          <figure class="carta carta--dir"><img src="assets/img/look-renda.webp" alt=""></figure>
+          <figure class="arco">
+            <img class="arco__img is-on" src="assets/img/look-amarelo.webp" alt="">
+            <img class="arco__img" src="assets/img/look-jardim.webp" alt="">
+            <img class="arco__img" src="assets/img/look-vestido-branco.webp" alt="">
+          </figure>
+        </div>
+
+        <div class="momento is-on" data-momento="0">
+          <div class="painel painel--hero">
+            <p class="rotulo">Anylory Boutique · Itupeva</p>
+            <h1>Moda feminina com <em>estilo</em> e personalidade</h1>
+          </div>
+        </div>
+        <div class="momento" data-momento="1">
+          <div class="painel painel--hero">
+            <p class="rotulo">Linho, laise, bordado e jeans</p>
+            <p class="momento__frase">Peças leves, com aquele detalhe que faz toda a diferença: renda, bordado à mão, alfaiataria em tom manteiga.</p>
+          </div>
+        </div>
+        <div class="momento" data-momento="2">
+          <div class="painel painel--hero">
+            <p class="rotulo">Bag Delivery · Envio para todo o Brasil</p>
+            <p class="momento__frase">Escolha com calma, prove em casa e fique só com o que é a sua cara.</p>
+            <a class="botao js-whats" href="#contato">Quero ver as novidades</a>
+          </div>
+        </div>
+
+        <div class="cine__dica" aria-hidden="true"><span></span>role</div>
+      </div>
+    </section>
+
+    <!-- 2 · Secret Garden -->
+    <section class="secao manifesto" id="colecao">
+      <div class="manifesto__texto revela">
+        <div class="painel">
+          <p class="rotulo"><b>01</b> Coleção cápsula · Verão 2026</p>
+          <h2>Secret <em>Garden</em></h2>
+          <p>Romantismo e sofisticação em tecidos leves, tons suaves e detalhes encantadores. Laise em ton blush, vestidos em algodão bordado com decote nadador, estampas que parecem colhidas no jardim.</p>
+          <p class="assinatura">Para vestir com charme e autenticidade neste verão.</p>
+        </div>
+      </div>
+      <div class="manifesto__arte">
+        <figure class="arte arte--arco parallax" data-vel="-0.08"><img src="assets/img/sg-conjunto.webp" alt="Conjunto em tom rosado da coleção Secret Garden" loading="lazy"></figure>
+        <figure class="arte arte--oval parallax" data-vel="0.12"><img src="assets/img/sg-retrato.webp" alt="Retrato com blusa em laise da coleção Secret Garden" loading="lazy"></figure>
+        <span class="selo" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+            <text><textPath href="#circ">SECRET GARDEN · VERÃO 2026 · ANYLORY BOUTIQUE · </textPath></text></svg>
+          <i>✿</i>
+        </span>
+      </div>
+    </section>
+
+    <!-- 3 · Lookbook horizontal -->
+    <section class="trilho" aria-label="Lookbook">
+      <div class="trilho__palco">
+        <div class="trilho__cabeca">
+          <p class="rotulo"><b>02</b> Lookbook</p>
+          <h2>Looks que <em>falam</em> por você</h2>
+        </div>
+        <div class="trilho__faixa">
+          <figure class="look"><div class="look__img"><img src="assets/img/lb-manteiga.webp" alt="Conjunto amarelo manteiga" loading="lazy"></div><figcaption><span>Amarelo manteiga</span>Leveza com toque de alfaiataria</figcaption></figure>
+          <figure class="look"><div class="look__img"><img src="assets/img/sg-vestido.webp" alt="Vestido da coleção Secret Garden" loading="lazy"></div><figcaption><span>Secret Garden</span>Vestido leve e romântico</figcaption></figure>
+          <figure class="look"><div class="look__img"><img src="assets/img/lb-vermelho.webp" alt="Conjunto vermelho" loading="lazy"></div><figcaption><span>Vermelho</span>Clássico e ousado na medida certa</figcaption></figure>
+          <figure class="look"><div class="look__img"><img src="assets/img/lb-laise.webp" alt="Look em laise off-white" loading="lazy"></div><figcaption><span>Laise</span>Frescor e detalhes delicados</figcaption></figure>
+          <figure class="look"><div class="look__img"><img src="assets/img/lb-longo.webp" alt="Vestido longo vermelho" loading="lazy"></div><figcaption><span>Vestido longo</span>Marcante e cheio de charme</figcaption></figure>
+          <figure class="look"><div class="look__img"><img src="assets/img/sg-estampa.webp" alt="Blusa estampada da coleção Secret Garden" loading="lazy"></div><figcaption><span>Estampa floral</span>Um jardim para vestir</figcaption></figure>
+          <figure class="look"><div class="look__img"><img src="assets/img/lb-linho.webp" alt="Looks em linho preto" loading="lazy"></div><figcaption><span>Linho preto</span>A força do preto, leve</figcaption></figure>
+          <figure class="look"><div class="look__img"><img src="assets/img/sg-amarelo.webp" alt="Vestido amarelo de babados da coleção Secret Garden" loading="lazy"></div><figcaption><span>Amarelo</span>Ilumina qualquer ocasião</figcaption></figure>
+          <figure class="look"><div class="look__img"><img src="assets/img/lb-preto.webp" alt="Pantalona preta com top" loading="lazy"></div><figcaption><span>Pantalona</span>Conforto com elegância</figcaption></figure>
+          <a class="look look--fim js-insta" href="#" target="_blank" rel="noopener">
+            <span class="look__fim-al">AL</span>
+            <span>Ver mais looks<br>no Instagram</span>
+            <i aria-hidden="true">→</i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · Jeans -->
+    <section class="secao jeans" id="jeans">
+      <div class="jeans__arte">
+        <figure class="arte arte--arco lupa" data-lupa><img src="assets/img/jeans-bordado.webp" alt="Detalhe de jeans com bordado floral" loading="lazy"><span class="lupa__lente" aria-hidden="true"></span></figure>
+        <p class="jeans__dica" aria-hidden="true">passe o cursor para ver o bordado de perto</p>
+      </div>
+      <div class="jeans__texto revela">
+        <div class="painel painel--escuro">
+          <p class="rotulo"><b>03</b> Jeans</p>
+          <h2>A calça certa faz <em>toda</em> a diferença</h2>
+          <p>Mom jeans, flare claro com brilho sutil, shorts de barra desfiada e o jeans bordado, que transforma o básico em algo único. Modelagens pensadas para vestir bem e ir do casual ao elegante.</p>
+          <ul class="etiquetas">
+            <li>Consciência Jeans</li><li>Caramella Jeans</li><li>Montaria</li><li>Bordados</li>
+          </ul>
+        </div>
+        <div class="jeans__mini">
+          <figure class="arte arte--oval parallax" data-vel="0.1"><img src="assets/img/jeans-mom.webp" alt="Mom jeans de lavagem média" loading="lazy"></figure>
+          <figure class="arte arte--oval parallax" data-vel="-0.06"><img src="assets/img/jeans-shorts.webp" alt="Shorts jeans com cordão" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · Tons: paleta Encanto Solar -->
+    <section class="secao tons" id="tons">
+      <div class="tons__texto revela">
+        <div class="painel">
+          <p class="rotulo"><b>04</b> Paleta Encanto Solar</p>
+          <h2>Cada tom, <em>um</em> look</h2>
+          <p>Escolha uma cor e veja como ela veste.</p>
+          <div class="tons__lista" role="radiogroup" aria-label="Escolha um tom">
+            <button class="tom is-on" role="radio" aria-checked="true" data-cor="#F3E7B8" data-img="look-amarelo" data-nome="Amarelo suave" style="--c:#F3E7B8"><span>Amarelo suave</span></button>
+            <button class="tom" role="radio" aria-checked="false" data-cor="#F2D9D0" data-img="look-rosa" data-nome="Rosa claro" style="--c:#F2D9D0"><span>Rosa claro</span></button>
+            <button class="tom" role="radio" aria-checked="false" data-cor="#DCE5C9" data-img="tom-verde" data-nome="Verde claro" style="--c:#DCE5C9"><span>Verde claro</span></button>
+            <button class="tom" role="radio" aria-checked="false" data-cor="#F0C0A6" data-img="tom-salmao" data-nome="Salmão" style="--c:#F0C0A6"><span>Salmão</span></button>
+            <button class="tom" role="radio" aria-checked="false" data-cor="#E9DCC6" data-img="tom-areia" data-nome="Areia" style="--c:#E9DCC6"><span>Areia</span></button>
+            <button class="tom" role="radio" aria-checked="false" data-cor="#F6F1E4" data-img="look-renda" data-nome="Off-white" style="--c:#F6F1E4"><span>Off-white</span></button>
+            <button class="tom" role="radio" aria-checked="false" data-cor="#FFFFFF" data-img="look-vestido-branco" data-nome="Branco" style="--c:#FFFFFF"><span>Branco</span></button>
+            <button class="tom" role="radio" aria-checked="false" data-cor="#D9B79C" data-img="tom-caramelo" data-nome="Caramelo" style="--c:#B9805A"><span>Caramelo</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="tons__arte">
+        <figure class="arte arte--arco tons__vitrine">
+          <img class="is-on" src="assets/img/look-amarelo.webp" alt="Look no tom amarelo suave">
+          <img src="assets/img/look-amarelo.webp" alt="">
+        </figure>
+        <p class="tons__nome" aria-live="polite">Amarelo suave</p>
+      </div>
+    </section>
+
+    <!-- 6 · Bag Delivery e envio -->
+    <section class="secao bag" id="bag">
+      <div class="bag__fundo" aria-hidden="true"><img src="assets/img/look-off.webp" alt="" loading="lazy"></div>
+      <div class="bag__grade">
+        <div class="painel painel--vidro revela">
+          <p class="rotulo"><b>05</b> Bag Delivery</p>
+          <h2>O provador vai <em>até</em> você</h2>
+          <ol class="passos">
+            <li><b>Conte o que procura</b><span>Ocasião, tamanho e as cores de que você gosta, pelo WhatsApp ou pelo Direct.</span></li>
+            <li><b>A bag chega</b><span>Separamos as peças com carinho e levamos até você.</span></li>
+            <li><b>Prove com calma</b><span>Em casa, com seus sapatos e acessórios. Fica só o que for a sua cara.</span></li>
+          </ol>
+        </div>
+        <div class="painel painel--vidro envio revela">
+          <span class="envio__mapa" aria-hidden="true">
+            <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="30"/><circle cx="50" cy="50" r="14"/><circle class="ponto" cx="50" cy="50" r="3.5"/></svg>
+          </span>
+          <h3>Envio para todo o Brasil</h3>
+          <p>Viu um look no Instagram e está longe de Itupeva? A gente embala e envia.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 · Loja física -->
+    <section class="secao loja" id="loja">
+      <div class="loja__mapa revela">
+        <iframe title="Mapa da loja AL Moda Feminina em Itupeva" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Rua+Comendador+Xisto+Araripe,+Itupeva+-+SP,+13295-120&output=embed"></iframe>
+      </div>
+      <div class="loja__texto revela">
+        <div class="painel">
+          <p class="rotulo"><b>06</b> Loja física</p>
+          <h2>Venha <em>provar</em> pessoalmente</h2>
+          <address>
+            <span class="js-rua">Rua Comendador Xisto Araripe</span><br>
+            <span class="js-cidade">Itupeva · SP</span> · CEP <span class="js-cep">13295-120</span>
+          </address>
+          <div class="loja__botoes">
+            <a class="botao" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Comendador+Xisto+Araripe,+Itupeva+-+SP,+13295-120">Como chegar</a>
+            <a class="botao botao--linha js-whats" href="#contato">Avisar que estou indo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 · Contato: monta a mensagem e abre o WhatsApp -->
+    <section class="secao contato" id="contato">
+      <div class="contato__fundo" aria-hidden="true"><img src="assets/img/sg-retrato.webp" alt="" loading="lazy"></div>
+      <div class="painel painel--form revela">
+        <p class="rotulo"><b>07</b> Atendimento</p>
+        <h2>Monte seu <em>provador</em></h2>
+        <p class="contato__sub">Conte o que você procura e a gente separa as peças. A mensagem já vai pronta.</p>
+        <form class="form" novalidate>
+          <label class="campo"><span>Seu nome</span><input name="nome" autocomplete="given-name" required></label>
+          <fieldset class="campo">
+            <legend>O que você procura</legend>
+            <div class="chips">
+              <label><input type="checkbox" name="procura" value="Jeans"><span>Jeans</span></label>
+              <label><input type="checkbox" name="procura" value="Vestidos"><span>Vestidos</span></label>
+              <label><input type="checkbox" name="procura" value="Conjuntos"><span>Conjuntos</span></label>
+              <label><input type="checkbox" name="procura" value="Linho e alfaiataria"><span>Linho e alfaiataria</span></label>
+              <label><input type="checkbox" name="procura" value="Secret Garden"><span>Secret Garden</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="campo">
+            <legend>Tamanho</legend>
+            <div class="chips chips--tam">
+              <label><input type="radio" name="tamanho" value="PP"><span>PP</span></label>
+              <label><input type="radio" name="tamanho" value="P"><span>P</span></label>
+              <label><input type="radio" name="tamanho" value="M"><span>M</span></label>
+              <label><input type="radio" name="tamanho" value="G"><span>G</span></label>
+              <label><input type="radio" name="tamanho" value="GG"><span>GG</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="campo">
+            <legend>Como prefere</legend>
+            <div class="chips">
+              <label><input type="radio" name="entrega" value="Bag Delivery" checked><span>Bag Delivery</span></label>
+              <label><input type="radio" name="entrega" value="Provar na loja"><span>Provar na loja</span></label>
+              <label><input type="radio" name="entrega" value="Envio pelos Correios"><span>Envio</span></label>
+            </div>
+          </fieldset>
+          <label class="campo"><span>Algum detalhe? <i>(opcional)</i></span><textarea name="obs" rows="2" placeholder="Ex.: um vestido para um casamento em dezembro"></textarea></label>
+          <button class="botao botao--cheio" type="submit"><span class="js-form-rotulo">Enviar pelo WhatsApp</span></button>
+          <p class="form__erro" role="alert" hidden>Escreva seu nome para a gente saber com quem falar.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape__al" aria-hidden="true">AL</div>
+    <div class="rodape__linha">
+      <p><b>AL Moda Feminina</b> · Anylory Boutique</p>
+      <p>Itupeva · SP</p>
+      <a class="js-insta" href="#" target="_blank" rel="noopener">@anylorymodafeminina</a>
+      <p class="js-ano">© 2026</p>
+    </div>
+  </footer>
+
+  <a class="flutuante js-whats" href="#contato" aria-label="Conversar com a loja">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.8 5.1 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>

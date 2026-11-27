@@ -1,0 +1,34 @@
+# AL Moda Feminina · site
+
+Site editorial da loja **AL Moda Feminina / Anylory Boutique** (Itupeva-SP), feito com as fotos do Instagram [@anylorymodafeminina](https://www.instagram.com/anylorymodafeminina/).
+
+Site estático: HTML, CSS e JS puros, sem build. Fica tudo em `site/`.
+
+## Ver no computador
+```
+cd site
+python -m http.server 4173
+```
+Abrir http://localhost:4173
+
+## Editar os dados
+`site/config.js`:
+- `whatsapp.numero`: só dígitos com 55 + DDD (ex.: `5511999998888`). **Enquanto estiver vazio, os botões e o formulário levam para o Direct do Instagram** (o formulário copia a mensagem para colar).
+- `whatsapp.mensagem`: texto inicial do botão.
+- `endereco`: rua, cidade e CEP.
+
+## Seções
+1. Abertura cinematográfica: a rolagem conduz três momentos com fotos em arco
+2. Secret Garden: coleção cápsula verão 2026
+3. Lookbook: faixa horizontal guiada pela rolagem (no celular, carrossel com o dedo)
+4. Jeans: lupa sobre o bordado (desktop)
+5. Paleta Encanto Solar: clicar num tom troca o look e a cor do fundo
+6. Bag Delivery e envio para todo o Brasil
+7. Loja física com mapa
+8. "Monte seu provador": formulário que monta a mensagem e abre o WhatsApp
+
+## Pendências
+- Número de WhatsApp da loja.
+- Confirmar o texto do Bag Delivery (como funciona na prática: região, prazo).
+- Horário de funcionamento (não incluído por falta do dado).
+- Fotos com modelo vêm de campanhas das marcas fornecedoras: confirmar que a loja pode usá-las no site.

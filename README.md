@@ -4,6 +4,16 @@ Site editorial da loja **AL Moda Feminina / Anylory Boutique** (Itupeva-SP), fei
 
 Site estático: HTML, CSS e JS puros, sem build. Fica tudo em `site/`.
 
+## No ar
+**https://vitorandrade25.github.io/al-moda-feminina/** (GitHub Pages, branch `gh-pages` = conteúdo da pasta `site/`).
+
+Para atualizar depois de mudar o site, faça o commit no `master` e rode:
+```
+git push origin master
+git push origin $(git subtree split --prefix site):gh-pages --force
+```
+Leva 1 a 2 minutos para aparecer. Para voltar a uma versão anterior, rode o mesmo comando a partir do commit antigo.
+
 ## Ver no computador
 ```
 cd site
